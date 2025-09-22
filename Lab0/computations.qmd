@@ -1,9 +1,13 @@
 ---
 title: Quarto Computations
+format: 
+  html:
+    code-fold: true
 echo: false
 fig-height: 3.5
 fig-width: 6
 ---
+<https://github.com/bekahmccurry/machine-learning-lab0.git>
 
 This dataset contains a subset of the fuel economy data from the EPA.
 
