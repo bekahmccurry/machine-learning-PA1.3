@@ -2,7 +2,7 @@
 title: Quarto Computations
 format: 
   html:
-    code-fold: true
+    embed-resources: true
 echo: false
 fig-height: 3.5
 fig-width: 6
